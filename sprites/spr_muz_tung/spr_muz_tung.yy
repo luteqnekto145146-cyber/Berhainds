@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"muz",
-    "path":"folders/igra/muz.yy",
+    "path":"folders/igra/menu/muz.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

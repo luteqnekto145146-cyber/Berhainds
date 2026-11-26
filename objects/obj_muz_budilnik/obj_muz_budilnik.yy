@@ -11,7 +11,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"muz",
-    "path":"folders/igra/muz.yy",
+    "path":"folders/igra/menu/muz.yy",
   },
   "parentObjectId":null,
   "persistent":false,

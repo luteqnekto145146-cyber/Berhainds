@@ -9,8 +9,8 @@
   "name":"obj_brown_surprien",
   "overriddenProperties":[],
   "parent":{
-    "name":"BERHAIND",
-    "path":"BERHAIND.yyp",
+    "name":"serega",
+    "path":"folders/igra/cozidateli/serega.yy",
   },
   "parentObjectId":{
     "name":"obj_vrag",

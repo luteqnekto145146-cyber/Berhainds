@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"vazhnoe soobshenie dlya vseh",
   "name":"vazhnoe soobshenie dlya vseh",
   "openedOnFirstLoad":true,

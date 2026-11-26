@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"pereimenyete_psh",
   "name":"pereimenyete_psh",
   "parent":{
