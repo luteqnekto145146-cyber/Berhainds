@@ -13,8 +13,8 @@
   ],
   "name":"r_mini_game_room",
   "parent":{
-    "name":"BERHAIND",
-    "path":"BERHAIND.yyp",
+    "name":"нерассортированное",
+    "path":"folders/нерассортированное.yy",
   },
   "parentRoom":null,
   "physicsSettings":{
