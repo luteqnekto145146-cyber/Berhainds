@@ -27,8 +27,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"BERHAIND",
-    "path":"BERHAIND.yyp",
+    "name":"нерассортированное",
+    "path":"folders/нерассортированное.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
