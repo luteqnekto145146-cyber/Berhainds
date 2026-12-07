@@ -48,8 +48,8 @@
     {"name":"muz","order":3,"path":"folders/igra/menu/muz.yy",},
     {"name":"rooms","order":2,"path":"folders/igra/menu/rooms.yy",},
     {"name":"tielsets","order":4,"path":"folders/igra/tielsets.yy",},
-    {"name":"laboratory","order":27,"path":"folders/laboratory.yy",},
-    {"name":"нерассортированное","order":46,"path":"folders/нерассортированное.yy",},
+    {"name":"laboratory","order":5,"path":"folders/igra/laboratory.yy",},
+    {"name":"нерассортированное","order":6,"path":"folders/igra/нерассортированное.yy",},
   ],
   "ResourceOrderSettings":[
     {"name":"fnt_main","order":38,"path":"fonts/fnt_main/fnt_main.yy",},

@@ -78,8 +78,8 @@
     {"$GMFolder":"","%Name":"tielsets","folderPath":"folders/igra/tielsets.yy","name":"tielsets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"sprites","folderPath":"folders/igra/tielsets/sprites.yy","name":"sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"tielsetes","folderPath":"folders/igra/tielsets/tielsetes.yy","name":"tielsetes","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"laboratory","folderPath":"folders/laboratory.yy","name":"laboratory","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"нерассортированное","folderPath":"folders/нерассортированное.yy","name":"нерассортированное","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"laboratory","folderPath":"folders/igra/laboratory.yy","name":"laboratory","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"нерассортированное","folderPath":"folders/igra/нерассортированное.yy","name":"нерассортированное","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[
     {"link":"io.gamemaker.gmparticlepresets-1.0.0","name":"io.gamemaker.gmparticlepresets-1.0.0","path":"io.gamemaker.gmparticlepresets-1.0.0.yyp",},

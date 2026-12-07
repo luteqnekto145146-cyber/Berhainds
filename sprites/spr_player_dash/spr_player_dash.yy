@@ -29,7 +29,7 @@
   "origin":4,
   "parent":{
     "name":"нерассортированное",
-    "path":"folders/нерассортированное.yy",
+    "path":"folders/igra/нерассортированное.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -14,7 +14,7 @@
   "name":"r_mini_game_room",
   "parent":{
     "name":"нерассортированное",
-    "path":"folders/нерассортированное.yy",
+    "path":"folders/igra/нерассортированное.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"laboratory",
-    "path":"folders/laboratory.yy",
+    "path":"folders/igra/laboratory.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

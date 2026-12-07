@@ -279,7 +279,7 @@
   "name":"lab_room",
   "parent":{
     "name":"laboratory",
-    "path":"folders/laboratory.yy",
+    "path":"folders/igra/laboratory.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

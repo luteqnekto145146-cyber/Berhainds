@@ -7,7 +7,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"laboratory",
-    "path":"folders/laboratory.yy",
+    "path":"folders/igra/laboratory.yy",
   },
   "parentObjectId":null,
   "persistent":false,

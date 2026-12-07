@@ -15,7 +15,7 @@
   "name":"laboratory_abandoned",
   "parent":{
     "name":"laboratory",
-    "path":"folders/laboratory.yy",
+    "path":"folders/igra/laboratory.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

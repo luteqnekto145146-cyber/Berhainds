@@ -13,7 +13,7 @@
   "out_tilevborder":2,
   "parent":{
     "name":"laboratory",
-    "path":"folders/laboratory.yy",
+    "path":"folders/igra/laboratory.yy",
   },
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
