@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"Plani",
+  "name":"Plani",
+  "parent":{
+    "name":"BERHAIND",
+    "path":"BERHAIND.yyp",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

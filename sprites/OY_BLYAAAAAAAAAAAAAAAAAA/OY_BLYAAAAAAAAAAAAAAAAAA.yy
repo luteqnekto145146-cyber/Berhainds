@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"переименновать!!!",
-    "path":"folders/obrashenie/переименновать!!!.yy",
+    "name":"нерассортированное",
+    "path":"folders/нерассортированное.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
