@@ -43,12 +43,12 @@
     {"name":"monsters","order":1,"path":"folders/igra/glava2/monsters.yy",},
     {"name":"blisnie_boi_2_glava","order":1,"path":"folders/igra/glava2/monsters/blisnie_boi_2_glava.yy",},
     {"name":"robots","order":2,"path":"folders/igra/glava2/robots.yy",},
-    {"name":"laboratory","order":5,"path":"folders/igra/laboratory.yy",},
     {"name":"menu","order":2,"path":"folders/igra/menu.yy",},
     {"name":"knopki","order":1,"path":"folders/igra/menu/knopki.yy",},
     {"name":"muz","order":3,"path":"folders/igra/menu/muz.yy",},
     {"name":"rooms","order":2,"path":"folders/igra/menu/rooms.yy",},
     {"name":"tielsets","order":4,"path":"folders/igra/tielsets.yy",},
+    {"name":"laboratory","order":5,"path":"folders/igra/laboratory.yy",},
     {"name":"нерассортированное","order":6,"path":"folders/igra/нерассортированное.yy",},
   ],
   "ResourceOrderSettings":[

@@ -70,7 +70,6 @@
     {"$GMFolder":"","%Name":"boses","folderPath":"folders/igra/glava2/monsters/boses.yy","name":"boses","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"robots","folderPath":"folders/igra/glava2/robots.yy","name":"robots","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"SIROFIM","folderPath":"folders/igra/glava2/SIROFIM.yy","name":"SIROFIM","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"laboratory","folderPath":"folders/igra/laboratory.yy","name":"laboratory","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"menu","folderPath":"folders/igra/menu.yy","name":"menu","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"fons","folderPath":"folders/igra/menu/fons.yy","name":"fons","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"knopki","folderPath":"folders/igra/menu/knopki.yy","name":"knopki","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -79,6 +78,7 @@
     {"$GMFolder":"","%Name":"tielsets","folderPath":"folders/igra/tielsets.yy","name":"tielsets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"sprites","folderPath":"folders/igra/tielsets/sprites.yy","name":"sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"tielsetes","folderPath":"folders/igra/tielsets/tielsetes.yy","name":"tielsetes","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"laboratory","folderPath":"folders/igra/laboratory.yy","name":"laboratory","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"нерассортированное","folderPath":"folders/igra/нерассортированное.yy","name":"нерассортированное","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[
