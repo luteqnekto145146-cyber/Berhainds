@@ -18,7 +18,7 @@
   "name":"r_Settings_Menu",
   "parent":{
     "name":"rooms",
-    "path":"folders/igra/rooms.yy",
+    "path":"folders/igra/menu/rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

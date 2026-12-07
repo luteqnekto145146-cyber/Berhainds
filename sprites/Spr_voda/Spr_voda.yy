@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"sprites",
-    "path":"folders/igra/glava1/tielsets/sprites.yy",
+    "path":"folders/igra/tielsets/sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
