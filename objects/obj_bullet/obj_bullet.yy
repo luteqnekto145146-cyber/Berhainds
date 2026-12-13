@@ -1,7 +1,11 @@
 {
   "$GMObject":"",
   "%Name":"obj_bullet",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":12,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_vrag","path":"objects/obj_vrag/obj_vrag.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_bullet",
   "overriddenProperties":[],
@@ -9,10 +13,7 @@
     "name":"serega",
     "path":"folders/igra/cozidateli/serega.yy",
   },
-  "parentObjectId":{
-    "name":"obj_patron_parent",
-    "path":"objects/obj_patron_parent/obj_patron_parent.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
