@@ -1,0 +1,12 @@
+{
+  "$GMTimeline":"",
+  "%Name":"Timeline5",
+  "momentList":[],
+  "name":"Timeline5",
+  "parent":{
+    "name":"Vse_ot_Matvei",
+    "path":"folders/igra/cozidateli/Matvei/Vse_ot_Matvei.yy",
+  },
+  "resourceType":"GMTimeline",
+  "resourceVersion":"2.0",
+}

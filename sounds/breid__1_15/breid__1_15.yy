@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"breid__1_15",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":2,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":107.990204,
+  "exportDir":"",
+  "name":"breid__1_15",
+  "parent":{
+    "name":"music",
+    "path":"folders/igra/cozidateli/Matvei/Vse_ot_Matvei/music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"breid__1_15.ogg",
+  "volume":1.0,
+}

@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"idk",
   "parent":{
-    "name":"Vse_ot_Matvei",
-    "path":"folders/igra/cozidateli/Matvei/Vse_ot_Matvei.yy",
+    "name":"music",
+    "path":"folders/igra/cozidateli/Matvei/Vse_ot_Matvei/music.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
