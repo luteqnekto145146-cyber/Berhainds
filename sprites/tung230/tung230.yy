@@ -1,27 +1,27 @@
 {
   "$GMSprite":"v2",
-  "%Name":"Spr_kosti_dla_sobak_raznocvetnye",
+  "%Name":"tung230",
   "bboxMode":0,
-  "bbox_bottom":97,
-  "bbox_left":0,
+  "bbox_bottom":86,
+  "bbox_left":36,
   "bbox_right":99,
-  "bbox_top":2,
+  "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"d096a130-1f6c-4c55-b62d-f605b9fc3db8","name":"d096a130-1f6c-4c55-b62d-f605b9fc3db8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"082f8937-4344-4260-a03e-c42a795eb889","name":"082f8937-4344-4260-a03e-c42a795eb889","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":100,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"24576d90-908f-4924-898b-1fd91e7c6268","blendMode":0,"displayName":"default","isLocked":false,"name":"24576d90-908f-4924-898b-1fd91e7c6268","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"9b9a61cc-8532-4cb6-ab40-213d634868b5","blendMode":0,"displayName":"default","isLocked":false,"name":"9b9a61cc-8532-4cb6-ab40-213d634868b5","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"Spr_kosti_dla_sobak_raznocvetnye",
+  "name":"tung230",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -33,7 +33,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"Spr_kosti_dla_sobak_raznocvetnye",
+    "%Name":"tung230",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -57,7 +57,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"Spr_kosti_dla_sobak_raznocvetnye",
+    "name":"tung230",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d096a130-1f6c-4c55-b62d-f605b9fc3db8","path":"sprites/Spr_kosti_dla_sobak_raznocvetnye/Spr_kosti_dla_sobak_raznocvetnye.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"59f88858-f898-489e-8751-eb5bc38bfd4f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"082f8937-4344-4260-a03e-c42a795eb889","path":"sprites/tung230/tung230.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f548058c-844c-4820-9707-caf2e4798f45","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
