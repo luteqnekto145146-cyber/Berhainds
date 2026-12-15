@@ -1,13 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"obj_ubei_ego",
+  "%Name":"obj_ptichka",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":true,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":true,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"pooptube","path":"objects/pooptube/pooptube.yy",},"eventNum":0,"eventType":4,"isDnD":true,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_ubei_ego",
+  "name":"obj_ptichka",
   "overriddenProperties":[],
   "parent":{
     "name":"Vse_ot_Matvei",
