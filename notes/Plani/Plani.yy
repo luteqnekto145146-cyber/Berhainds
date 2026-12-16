@@ -3,8 +3,8 @@
   "%Name":"Plani",
   "name":"Plani",
   "parent":{
-    "name":"BERHAIND",
-    "path":"BERHAIND.yyp",
+    "name":"igra",
+    "path":"folders/igra.yy",
   },
   "resourceType":"GMNotes",
   "resourceVersion":"2.0",
